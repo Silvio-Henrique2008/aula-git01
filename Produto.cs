@@ -8,5 +8,6 @@ namespace Ativ_Git_01
 {
     internal class Produto
     {
+        int num = 3;
     }
 }
